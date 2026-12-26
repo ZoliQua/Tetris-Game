@@ -3,7 +3,7 @@
 [English](README.md) · [Deutsch](README.de.md) · **Magyar**
 
 Helyes, letisztult, típusbiztos **Tetris** **React 18**, **Vite** és **TypeScript** alapokon – SRS-forgatás, 7-es zsák, félretétel, szellemidom, billentyűzetre és érintésre is, rácsos DOM, canvas és játékmotor nélkül.
-Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizennyolc játékának egyike.
+Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** huszonegy játékának egyike.
 
 [![CI](https://github.com/ZoliQua/Tetris-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Tetris-Game/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-MIT-green)
@@ -55,6 +55,9 @@ Minden játék önálló repó, amely a portálba is becsatlakozik. Egy közös 
 | ♟️ Dáma | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Stratégia |
 | 🔳 Szudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logikai |
 | 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logikai |
+| 🌓 Reversi | [Reversi-Game](https://github.com/ZoliQua/Reversi-Game) | Stratégia |
+| 🀫 Mahjong pasziánsz | [Mahjong-Solitaire-Game](https://github.com/ZoliQua/Mahjong-Solitaire-Game) | Logikai |
+| 🔤 Szókitaláló | [Word-Guess-Game](https://github.com/ZoliQua/Word-Guess-Game) | Szójáték |
 
 ## ✨ Funkciók
 
